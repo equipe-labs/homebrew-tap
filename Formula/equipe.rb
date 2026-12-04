@@ -1,28 +1,28 @@
 class Equipe < Formula
   desc "Full software squad of AI agents, on your own Claude Code and Codex plans"
   homepage "https://equipe.app"
-  version "0.103.252"
+  version "0.103.253"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.252/equipe-aarch64-apple-darwin.tar.gz"
-      sha256 "9fac86b44c7a2a0d3d3a642c7237a383428731ef2077e18e6efd4992355005e2"
+      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.253/equipe-aarch64-apple-darwin.tar.gz"
+      sha256 "91f739416b470787c04439cf740a044d4e9a6ea5e0e7c0f7a5794f78d27f1970"
     end
     on_intel do
-      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.252/equipe-x86_64-apple-darwin.tar.gz"
-      sha256 "d876697399525169c9d4795943b495992c30032cba2cea5df743589bd9b0ecc5"
+      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.253/equipe-x86_64-apple-darwin.tar.gz"
+      sha256 "c7a4aa083f4c06a770e1eaf52c4b164de79316f55f9056e56f7dc464d14c35c3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.252/equipe-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "06bc9512c4cadca26d5b330c68c10c3cfd88f4b8bd7e4180b0e2c2b4fe56a871"
+      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.253/equipe-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d0e17967de50f10d6bb4b33aebad913ce3a4db47a486c6d49a5bf198bfc35063"
     end
     on_intel do
-      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.252/equipe-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4c418e5be92f685a4514a5fa2c4f8a72b8580dc6ad7dffa4f0e6005c6d721bd8"
+      url "https://github.com/equipe-labs/equipe/releases/download/v0.103.253/equipe-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "084f1ec90ffd9a896eae3979b3f46f733e1b077adbbb70457801ec5872d67714"
     end
   end
 
