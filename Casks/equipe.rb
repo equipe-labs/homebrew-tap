@@ -1,11 +1,11 @@
 cask "equipe" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.103.261"
-  sha256 arm:   "b71aaffb09899f655c34b5bca5a57a2e2b7d77af7a07b70cdc8a9716cd623f60",
-         intel: "daf23d09ecb24e85db2a431f58f8330bd93edb558f4fd4bb1ff1fc34ce2cbd03"
+  version "0.103.262"
+  sha256 arm:   "31ecd316e4b88dce739a4738683f24005596b10010873af383722d9ca698d450",
+         intel: "b444281274e8737d071c2d62f53f9d2d33b35bd876be5010cb676d2dc2471fa2"
 
-  url "https://github.com/equipe-labs/equipe/releases/download/v0.103.261/equipe-#{arch}.dmg"
+  url "https://github.com/equipe-labs/equipe/releases/download/v0.103.262/equipe-#{arch}.dmg"
   name "equipe"
   desc "Desktop app for a squad of AI agents on your own Claude Code and Codex plans"
   homepage "https://equipe.app"
